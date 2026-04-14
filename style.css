@@ -38,6 +38,7 @@ body p:hover, h3:hover{
 .right{
     margin-top: 80px;
     margin-left: 80px;
+    margin-right: 80px;
     .g1{
         display: flex;
         gap: 30px;
